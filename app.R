@@ -5,7 +5,6 @@ library(tidyr)
 library(readxl)
 library(here)
 
-df <- read_excel(here("pent_diagnostic_lester2021_Lc_final_Temp_VF.xlsx")) 
 # -------------------------------------------------------------------------
 # UI
 # -------------------------------------------------------------------------
